@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Default CRM Report: Group by Stage, Value = Expected Revenue, This Year -->
+    <record id="looker_default_crm_report" model="looker_studio.report">
+        <field name="name">Phân tích Pipeline theo Giai đoạn</field>
+        <field name="time_filter">this_year</field>
+        <field name="group_field">stage_id</field>
+        <field name="value_field">expected_revenue</field>
+        <field name="limit">1000</field>
+    </record>
+
+    <!-- Default Activity Report: Group by Activity Type -->
+    <record id="looker_default_activity_report" model="looker_studio.activity_report">
+        <field name="name">Hoạt động theo loại</field>
+        <field name="time_filter">this_year</field>
+        <field name="group_field">activity_type_id</field>
+        <field name="limit">1000</field>
+    </record>
+
+    <!-- Default Sales Performance Report: All Salespeople, This Year -->
+    <record id="looker_default_sales_report" model="looker_studio.sales_performance_report">
+        <field name="name">Hiệu suất bán hàng theo nhân viên</field>
+        <field name="time_filter">this_year</field>
+        <field name="group_by_mode">all</field>
+        <field name="limit">1000</field>
+    </record>
+</odoo>

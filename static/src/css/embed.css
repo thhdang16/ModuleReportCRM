@@ -1,0 +1,26 @@
+/* Make embedded report field span full width and reduce default gutters */
+.o_form_view .o_form_sheet {
+  padding-left: 8px;
+  padding-right: 8px;
+}
+.o_form_view .o_form_sheet .o_group.o_inner_group {
+  /* Ensure groups don't constrain child width */
+  width: 100%;
+}
+.o_form_view .o_form_sheet .o_field_html {
+  width: 100%;
+}
+.o_form_view .o_form_sheet .o_field_html iframe {
+  display: block;
+  width: 100% !important;
+  height: 85vh !important;
+  border: 0;
+}
+/* Optional: reduce left column max-width effect when using multi-column groups */
+.o_form_view .o_form_sheet .o_group > table {
+  table-layout: fixed;
+  width: 100%;
+}
+.o_form_view .o_form_sheet .o_group > table td {
+  width: auto;
+}
